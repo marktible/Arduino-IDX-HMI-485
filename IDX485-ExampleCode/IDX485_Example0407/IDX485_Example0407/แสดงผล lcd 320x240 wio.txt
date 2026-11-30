@@ -1,0 +1,11 @@
+แสดงผล lcd 320x240 wio terminal
+1.1แสดงบนจอว่า "SMART GREENHOUSE"
+1.2แสดงค่า realtime บนจอ; Temperature อุณหภูมิ DHT11 C, Humidity ความชื้น DHT11 %, Light Level BH1750 Lux, System MOde auto/manual
+2.Manual auto
+2.1 หากกด SW1 บน Wio (active low) สลับ manual auto
+2.2 หากอยู่ใน manual mode ใช้ switch 5 ทิศ บน wio; กดขึ้น relay 1 on กดลง relay 1 off
+3. auto mode
+3.1 ถ้า temp มากกส่า 32 realy 1 on temp น้อยกว่าหรือเท่ากับ 30 relay 1 off
+3.2 Led แสดงผล D0 to D9 แสดงลักษณะ bar graph สัมพันะ์กับค่า lux จาก bh1750
+3.3 อ่านค่าจาก v0(VR401) มาแล้วแปลงเป็นองศา 0 to 180 เพื่อควบคุม servo
+DHT11 ต่อ Gpio 4. BH1750 SDA GPIO 2, SCL GPIO 3. servo gpio 7. v0 gpio 13
